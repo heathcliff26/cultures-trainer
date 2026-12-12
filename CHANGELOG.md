@@ -1,5 +1,17 @@
 # Changelog
 
+Version v0.3.2
+--------------------
+Released: 2026-12-12
+
+🐛 Bug Fixes:
+- *(deps)* Update gomod
+
+⚙️ Miscellaneous Tasks:
+- *(builder)* Update image go-fyne-ci to v202611121610
+- Synced file(s) with heathcliff26/ci
+- *(builder)* Update image go-fyne-ci to v202612101807
+
 Version v0.3.1
 --------------------
 Released: 2026-11-12
@@ -18,6 +30,7 @@ Released: 2026-11-12
 - Synced file(s) with heathcliff26/ci
 - *(ci)* Remove gemfury job
 - *(builder)* Update image ghcr.io/heathcliff26/go-fyne-ci to v202611110607
+- *(release)* Update changelog for v0.3.1
 
 Version v0.3.0
 --------------------
